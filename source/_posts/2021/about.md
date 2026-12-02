@@ -14,8 +14,6 @@ tags: 关于
 
 ![](/image/avatar.webp)
 
-头像来自 [盐水啵咯  绘制的水月](https://m.weibo.cn/status/R9Pc0qTng)
-
 # 简史
 2001年，在浙江省出生。   
 2013年，注册 Steam 。   
